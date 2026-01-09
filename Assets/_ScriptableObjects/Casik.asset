@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 098c7b513ec25204c979caffe70a9921, type: 3}
+  m_Name: Casik
+  m_EditorClassIdentifier: 
+  sprites:
+  - {fileID: 21300000, guid: d81a8dde8dc8f3548a2fda3a58361991, type: 3}
+  - {fileID: 21300000, guid: 0bd95ef2444000c438fb42e05ae8a290, type: 3}
+  - {fileID: 21300000, guid: 89dbb396928d3464fb67cadeee0faf10, type: 3}
+  - {fileID: 21300000, guid: 2a8f09693797b4648b19660a9735bece, type: 3}
+  - {fileID: 21300000, guid: 16d5d4be3b4274046b1520c9ae455bb9, type: 3}
+  - {fileID: 21300000, guid: 84da503d1db39e648aab3a7774e6ac0c, type: 3}
+  - {fileID: 21300000, guid: 1721d5d6342725345b792471f406a31d, type: 3}
+  - {fileID: 21300000, guid: e956c72ab6131754796a9d54419af6a3, type: 3}
+  backSprite: {fileID: 21300000, guid: 03a144ff24952ed40b9a5bf6c6b873fb, type: 3}

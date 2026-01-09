@@ -1,0 +1,779 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9209381950079340382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/snd_garbage_throw
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/snd_garbage_throw
+  Guid:
+    Data1: 1744468996
+    Data2: 1132716015
+    Data3: 1300856967
+    Data4: 1391387802
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 180
+--- !u!114 &-6378270509838223949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/amb_drops
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/amb_drops
+  Guid:
+    Data1: 888234197
+    Data2: 1304757617
+    Data3: -1435184213
+    Data4: 458053809
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2913
+--- !u!114 &-5694948792355292634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/snd_bed_lay_down
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/snd_bed_lay_down
+  Guid:
+    Data1: 2079023555
+    Data2: 1176954026
+    Data3: 1741159825
+    Data4: -771598287
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 6222
+--- !u!114 &-5154391597142131830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Footsteps/Footsteps_carpet
+  m_EditorClassIdentifier: 
+  Path: event:/Footsteps/Footsteps_carpet
+  Guid:
+    Data1: -1856410758
+    Data2: 1251636593
+    Data3: -2136167020
+    Data4: -1118044416
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 400
+--- !u!114 &-4951731008881396336
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/amb_room_dark/Parameter 1
+  m_EditorClassIdentifier: 
+  Name: Parameter 1
+  StudioPath: 
+  Min: 1
+  Max: 4
+  Default: 1
+  ID:
+    data1: 2732133025
+    data2: 30877515
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-4677769060984767798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/3D/snd_fridge
+  m_EditorClassIdentifier: 
+  Path: event:/amb/3D/snd_fridge
+  Guid:
+    Data1: 342205760
+    Data2: 1258288713
+    Data3: -104264558
+    Data4: -503216280
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 31594
+--- !u!114 &-4144522528622697027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/snd_start_fx
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/snd_start_fx
+  Guid:
+    Data1: 1493000483
+    Data2: 1153899809
+    Data3: 2015731354
+    Data4: -1556617117
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 8400
+--- !u!114 &-4144363554903104786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/StreamingAssets/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 638907960290000000
+  FileSizes:
+  - Name: 
+    Value: 1982
+  Exists: 1
+--- !u!114 &-1935467571124235577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/Music/music_bomzh
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/Music/music_bomzh
+  Guid:
+    Data1: -815088510
+    Data2: 1147605679
+    Data3: -2145983560
+    Data4: 1939849541
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 88993
+--- !u!114 &-992858502326593150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Computer_on
+  m_EditorClassIdentifier: 
+  Path: event:/Computer_on
+  Guid:
+    Data1: 355014424
+    Data2: 1324713547
+    Data3: 1248927926
+    Data4: -1839435543
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 7793
+--- !u!114 &-874680844053224383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/snd_card_up
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/snd_card_up
+  Guid:
+    Data1: 610619839
+    Data2: 1146873034
+    Data3: -1244694118
+    Data4: 32293005
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 180
+--- !u!114 &-829675120013429811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Footsteps/Footsteps_wood
+  m_EditorClassIdentifier: 
+  Path: event:/Footsteps/Footsteps_wood
+  Guid:
+    Data1: -1250162089
+    Data2: 1296722723
+    Data3: 258445245
+    Data4: -543214392
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 625
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: -4144363554903104786}
+  - {fileID: 4968597245230080521}
+  EditorEvents:
+  - {fileID: -992858502326593150}
+  - {fileID: 5323938571280515931}
+  - {fileID: 4383916228505754043}
+  - {fileID: 3175737396012510090}
+  - {fileID: 1041711357968858464}
+  - {fileID: -829675120013429811}
+  - {fileID: -5154391597142131830}
+  - {fileID: -6378270509838223949}
+  - {fileID: -4144522528622697027}
+  - {fileID: 5299368149491767434}
+  - {fileID: 1925237116332095489}
+  - {fileID: -4677769060984767798}
+  - {fileID: 7803192186035981895}
+  - {fileID: -874680844053224383}
+  - {fileID: 4825058218638466895}
+  - {fileID: 2455674270627853842}
+  - {fileID: -9209381950079340382}
+  - {fileID: 3733055712383080593}
+  - {fileID: 737211219906878378}
+  - {fileID: -1935467571124235577}
+  - {fileID: 4461142969091232182}
+  - {fileID: 2371909149191261249}
+  - {fileID: -5694948792355292634}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: 4968597245230080521}
+  StringsBanks:
+  - {fileID: -4144363554903104786}
+  cacheVersion: 131847
+  cacheTime: 638907960290000000
+  SerializableEventsDict:
+  - key: event:/Computer_on
+    index: 0
+  - key: event:/amb/3D/amb_lamp
+    index: 1
+  - key: event:/amb/3D/amb_birds
+    index: 2
+  - key: event:/amb/2D/amb_room_dark
+    index: 3
+  - key: event:/trash
+    index: 4
+  - key: event:/Footsteps/Footsteps_wood
+    index: 5
+  - key: event:/Footsteps/Footsteps_carpet
+    index: 6
+  - key: event:/amb/2D/amb_drops
+    index: 7
+  - key: event:/amb/2D/snd_start_fx
+    index: 8
+  - key: event:/amb/2D/amb_bed
+    index: 9
+  - key: event:/amb/2D/amb_door_knock
+    index: 10
+  - key: event:/amb/3D/snd_fridge
+    index: 11
+  - key: event:/amb/2D/snd_casino_win
+    index: 12
+  - key: event:/amb/2D/snd_card_up
+    index: 13
+  - key: event:/amb/2D/snd_card_down
+    index: 14
+  - key: event:/amb/2D/UI/snd_mouse_click
+    index: 15
+  - key: event:/amb/2D/snd_garbage_throw
+    index: 16
+  - key: event:/amb/2D/Music/music_torch
+    index: 17
+  - key: event:/amb/2D/Music/music_happy
+    index: 18
+  - key: event:/amb/2D/Music/music_bomzh
+    index: 19
+  - key: event:/amb/2D/UI/snd_pages
+    index: 20
+  - key: event:/amb/2D/UI/snd_pickup_manga
+    index: 21
+  - key: event:/amb/2D/snd_bed_lay_down
+    index: 22
+--- !u!114 &737211219906878378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/Music/music_happy
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/Music/music_happy
+  Guid:
+    Data1: -1841431942
+    Data2: 1107756358
+    Data3: 255215021
+    Data4: 199406052
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 99000
+--- !u!114 &1041711357968858464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/trash
+  m_EditorClassIdentifier: 
+  Path: event:/trash
+  Guid:
+    Data1: 1838391888
+    Data2: 1122431532
+    Data3: 179065783
+    Data4: 1193543519
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1488
+--- !u!114 &1925237116332095489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/amb_door_knock
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/amb_door_knock
+  Guid:
+    Data1: -178251436
+    Data2: 1311249502
+    Data3: -906456141
+    Data4: 1503245588
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 899
+--- !u!114 &2371909149191261249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/UI/snd_pickup_manga
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/UI/snd_pickup_manga
+  Guid:
+    Data1: 874286531
+    Data2: 1098728224
+    Data3: -283780187
+    Data4: 757586702
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 211
+--- !u!114 &2455674270627853842
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/UI/snd_mouse_click
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/UI/snd_mouse_click
+  Guid:
+    Data1: 996297060
+    Data2: 1116049767
+    Data3: -1606333534
+    Data4: 119452329
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 208
+--- !u!114 &3175737396012510090
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/amb_room_dark
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/amb_room_dark
+  Guid:
+    Data1: -359817798
+    Data2: 1084922135
+    Data3: 991645357
+    Data4: 694833838
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -4951731008881396336}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 24032
+--- !u!114 &3733055712383080593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/Music/music_torch
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/Music/music_torch
+  Guid:
+    Data1: -1013371023
+    Data2: 1255812219
+    Data3: 819044752
+    Data4: 93160471
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 40941
+--- !u!114 &4383916228505754043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/3D/amb_birds
+  m_EditorClassIdentifier: 
+  Path: event:/amb/3D/amb_birds
+  Guid:
+    Data1: 1299916983
+    Data2: 1176021544
+    Data3: 1587509925
+    Data4: 574534523
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
+--- !u!114 &4461142969091232182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/UI/snd_pages
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/UI/snd_pages
+  Guid:
+    Data1: 1174412897
+    Data2: 1241509763
+    Data3: -831974750
+    Data4: -539169901
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 437
+--- !u!114 &4825058218638466895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/snd_card_down
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/snd_card_down
+  Guid:
+    Data1: -666783780
+    Data2: 1220391599
+    Data3: -1705161855
+    Data4: 1530614505
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 156
+--- !u!114 &4968597245230080521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/StreamingAssets/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 638907960290000000
+  FileSizes: []
+  Exists: 1
+--- !u!114 &5299368149491767434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/amb_bed
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/amb_bed
+  Guid:
+    Data1: 114494067
+    Data2: 1242677083
+    Data3: -84058699
+    Data4: -800207917
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 11916
+--- !u!114 &5323938571280515931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/3D/amb_lamp
+  m_EditorClassIdentifier: 
+  Path: event:/amb/3D/amb_lamp
+  Guid:
+    Data1: -2067682169
+    Data2: 1086368175
+    Data3: 1163670188
+    Data4: 1196712221
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 7972
+--- !u!114 &7803192186035981895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/amb/2D/snd_casino_win
+  m_EditorClassIdentifier: 
+  Path: event:/amb/2D/snd_casino_win
+  Guid:
+    Data1: -1289212379
+    Data2: 1191255124
+    Data3: 1936364680
+    Data4: 1121204548
+  Banks:
+  - {fileID: 4968597245230080521}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 921

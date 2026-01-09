@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6aa2c316fea4eddadfa1b6030c0b061, type: 3}
+  m_Name: GoToBed
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: GoToBed
+  <Description>k__BackingField: "\u041B\u0435\u0447\u044C \u0441\u043F\u0430\u0442\u044C"
+  <Priority>k__BackingField: 10
+  <Points>k__BackingField: 0
+  <CompletedCondition>k__BackingField: {fileID: 11400000, guid: 573a115f51608364cbc7a54c6776146c, type: 2}

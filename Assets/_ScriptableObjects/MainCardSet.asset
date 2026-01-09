@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 098c7b513ec25204c979caffe70a9921, type: 3}
+  m_Name: MainCardSet
+  m_EditorClassIdentifier: 
+  sprites:
+  - {fileID: 21300000, guid: b0e9cecddb734aa4cbc1973e5d7b7591, type: 3}
+  - {fileID: 21300000, guid: f27211e8b9a90a24aa485191bcd31964, type: 3}
+  - {fileID: 21300000, guid: 5426521bd4db746438e7920ea485a12a, type: 3}
+  - {fileID: 21300000, guid: 070f80a6394000941b9e74ff88196d59, type: 3}
+  - {fileID: 21300000, guid: 719ef1a5dbcf7174caea4992418fb012, type: 3}
+  - {fileID: 21300000, guid: 88846b04b123b9244a06d4544ffca054, type: 3}
+  - {fileID: 21300000, guid: bd883a4a89341a44a8451c165fdef218, type: 3}
+  - {fileID: 21300000, guid: 55b6bb17c60f42d4da70543fbd515641, type: 3}
+  backSprite: {fileID: 21300000, guid: 03a144ff24952ed40b9a5bf6c6b873fb, type: 3}
